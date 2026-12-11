@@ -1,0 +1,1 @@
+# Жоба Python стандартты кітапханаларын қолданады (unittest, json, os, uuid, datetime)

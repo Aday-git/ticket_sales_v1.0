@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+*.log
+.env
+.idea/
+.vscode/
+.DS_Store
+.github/modernize/
